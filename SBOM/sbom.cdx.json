@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/google/liblc3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "liblc3",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "liblc3"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.1.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "2bb3a1cf7259f596a6a7fa40bf610c669deb9da1df3146939b6b888426d296bc"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "dc8c6d0eb7c1f8b900d35c1dea526644611011aec00fbd26423cdd143e18eab5"
+        }
+      ],
+      "purl": "pkg:rpm/liblc3@1.1.3-1",
+      "type": "library",
+      "version": "1.1.3-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "276752ff54ce6a77d54ec133397b9d7e71f90caf3d9afa32d8b0e891b8ecb8af"
+        }
+      ],
+      "name": "liblc3-1.1.3.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/google/liblc3/archive/v1.1.3/liblc3-1.1.3.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "liblc3-1.1.3.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c0ae75eeb8985e8c1a8213efdae5c2565cd61a34bb2a9b437204106f20dfb355"
+        }
+      ],
+      "name": "0001-Revert-build-fix-rpath-issue.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/liblc3/raw/rawhide/f/0001-Revert-build-fix-rpath-issue.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "0001-Revert-build-fix-rpath-issue.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/google/liblc3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "liblc3",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "liblc3"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.1.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "2bb3a1cf7259f596a6a7fa40bf610c669deb9da1df3146939b6b888426d296bc"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "dc8c6d0eb7c1f8b900d35c1dea526644611011aec00fbd26423cdd143e18eab5"
+        }
+      ],
+      "purl": "pkg:rpm/liblc3@1.1.3-1",
+      "type": "library",
+      "version": "1.1.3-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
